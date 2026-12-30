@@ -2,349 +2,327 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Shark Café — calm but vibey fast-food café in Joburg. Browse the menu, then call or WhatsApp your order." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Shark Café, burgers, braai and wings in Johannesburg. Browse the menu, see your total, then send your order on WhatsApp." />
+  <meta name="theme-color" content="#070608" />
   <title>Shark Café | Menu & Orders</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffcf6e'/%3E%3Cpath d='M13 44C19 29 31 15 48 11C42 20 41 32 46 44Z' fill='%231d1508'/%3E%3Cpath d='M9 50C15 47 21 47 27 50S39 53 45 50S53 47 55 50' fill='none' stroke='%231d1508' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400,600,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <!-- Icon set: thin line icons, one stroke -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm-3 11.5V14l-3-3 4-3 2 3h2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l3-2 3 2 2-2 2 2 3-2 3 2V2l-3 2-3-2-2 2-2-2-3 2Z"/><path d="M8 9h8M8 13h6"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#ffcf6e"/><path d="M13 44C19 29 31 15 48 11C42 20 41 32 46 44Z" fill="#1d1508"/><path d="M9 50C15 47 21 47 27 50S39 53 45 50S53 47 55 50" fill="none" stroke="#1d1508" stroke-width="4" stroke-linecap="round"/></symbol>
+  </svg>
+
   <a class="skip-link" href="#menu">Skip to menu</a>
 
-  <!-- Desktop header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Shark Café home">
-        <span class="brand-mark" aria-hidden="true">🦈</span>
-        <span class="brand-text">
-          <span class="brand-name">Shark Café</span>
-          <span class="brand-tag">Calm, but vibey.</span>
-        </span>
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-name">Shark Café</span>
       </a>
 
-      <nav class="nav desktop-nav" aria-label="Primary">
+      <nav class="desktop-nav" aria-label="Primary">
         <a href="#menu">Menu</a>
         <a href="#about">About</a>
-        <a href="#location">Location</a>
-        <a class="nav-cta" href="#order">Order</a>
+        <a href="#location">Visit</a>
       </nav>
+
+      <div class="header-end">
+        <span class="status" data-status><span class="status-dot"></span><span class="status-text">Checking hours</span></span>
+        <a class="order-btn" href="#order" aria-label="Your order">
+          <svg class="ico"><use href="#i-bag"/></svg>
+          <span class="order-btn-label">Your order</span>
+          <span class="order-btn-count" id="headerCount">0</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
     <!-- Hero -->
-    <section class="reveal hero" data-section="home">
-      <div class="container hero-grid">
+    <section class="hero" data-section="home">
+      <div class="hero-panel">
         <div class="hero-copy">
-          <p class="eyebrow">Joburg • Mid-range • Fast & fresh</p>
-          <h1>Crave-worthy bites.<br><span class="soft">Zero stress.</span></h1>
+          <p class="eyebrow">Burgers, braai and wings &middot; Johannesburg</p>
+          <h1>Smash burgers, braai and ice&#8209;cold drinks</h1>
           <p class="lede">
-            Shark Café is your calm-but-vibey spot for juicy burgers, crispy sides, and cold drinks.
-            Browse the menu, then WhatsApp your order or call us.
+            Pick what you're craving and watch the total add up. Then send the order straight to our WhatsApp,
+            to collect or with delivery for R25.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#menu">View Menu</a>
-            <a class="btn btn-ghost" href="#order">Send an Order</a>
+            <a class="btn btn-primary" href="#menu">See the menu <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-quiet" href="#order">Send an order</a>
           </div>
 
-          <div class="hero-meta">
-            <div class="meta-chip">
-              <span class="meta-label">Hours</span>
-              <span class="meta-value">10:00 – 20:30</span>
-            </div>
-            <div class="meta-chip">
-              <span class="meta-label">Contact</span>
-              <span class="meta-value">WhatsApp or Call</span>
-            </div>
-          </div>
+          <ul class="hero-facts">
+            <li><svg class="ico"><use href="#i-clock"/></svg>Open daily 10:00 – 20:30</li>
+            <li><svg class="ico"><use href="#i-bike"/></svg>Delivery R25</li>
+            <li><svg class="ico"><use href="#i-chat"/></svg>Orders on WhatsApp</li>
+          </ul>
         </div>
 
-        <div class="hero-card" role="img" aria-label="A juicy burger close-up">
-          <div class="hero-card-overlay">
-            <p class="hero-card-title">Today’s mood</p>
-            <p class="hero-card-sub">juicy • crispy • ice-cold</p>
-          </div>
-        </div>
+        <figure class="hero-media">
+          <img src="thumbnails/beef-burger.jpg" alt="A double beef smash burger with melted cheese" fetchpriority="high" />
+          <figcaption class="hero-plate">
+            <span class="plate-text">
+              <span class="plate-kicker">Popular</span>
+              <span class="plate-name">Beef Smash Burger</span>
+            </span>
+            <span class="plate-price">R69</span>
+            <button class="plate-add" type="button" data-add="burger_beef" aria-label="Add Beef Smash Burger to your order"><svg class="ico"><use href="#i-plus"/></svg></button>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- Menu -->
-    <section class="reveal section" id="menu" data-section="menu">
+    <section class="section reveal" id="menu" data-section="menu">
       <div class="container">
         <div class="section-head">
-          <h2>Menu</h2>
-          <p class="section-sub">
-            Tap an item to add it. Adjust quantity. See your total. Then send your order via WhatsApp.
-          </p>
+          <div>
+            <h2>The menu</h2>
+            <p class="section-sub" id="menuSub">Burgers, braai, sides and cold drinks. Prices in rand</p>
+          </div>
+          <div class="menu-controls" role="tablist" aria-label="Menu filters">
+            <button class="pill is-active" data-filter="all" type="button">All</button>
+            <button class="pill" data-filter="burgers" type="button">Burgers</button>
+            <button class="pill" data-filter="braai" type="button">Braai</button>
+            <button class="pill" data-filter="wraps" type="button">Wraps</button>
+            <button class="pill" data-filter="sides" type="button">Sides</button>
+            <button class="pill" data-filter="drinks" type="button">Drinks</button>
+            <button class="pill" data-filter="sweet" type="button">Sweet</button>
+          </div>
         </div>
 
-        <div class="menu-controls" aria-label="Menu filters">
-          <button class="pill is-active" data-filter="all" type="button">All</button>
-          <button class="pill" data-filter="burgers" type="button">Burgers</button>
-          <button class="pill" data-filter="wraps" type="button">Wraps</button>
-          <button class="pill" data-filter="sides" type="button">Sides</button>
-          <button class="pill" data-filter="drinks" type="button">Drinks</button>
-          <button class="pill" data-filter="sweet" type="button">Sweet</button>
-        </div>
-
-        <div id="menuGrid" class="grid menu-grid" aria-live="polite"></div>
+        <div id="menuGrid" class="menu-grid" aria-live="polite"></div>
       </div>
     </section>
 
     <!-- About -->
-    <section class="reveal section" id="about" data-section="about">
+    <section class="section reveal" id="about" data-section="about">
       <div class="container about-grid">
-        <div class="about-card">
-          <h2>About Shark Café</h2>
+        <div class="about-copy">
+          <h2>Quick comfort food, without the fuss</h2>
           <p>
-            Shark Café is built for quick comfort: bold flavour, calm energy, and a menu that doesn’t waste your time.
-            Whether you’re grabbing a bite or sending an order ahead - we keep it simple, clean, and vibey.
+            Shark Café is built for bold flavour and a menu that doesn't waste your time. Whether you're grabbing a bite
+            or sending an order ahead, we keep it simple: clear prices, a total you can see, and food that's ready when you are.
           </p>
-          <ul class="ticks">
-            <li>Fast-food menu with real clarity</li>
-            <li>Mobile-first ordering via WhatsApp</li>
-            <li>Prices visible. Total shown instantly.</li>
+          <ul class="about-points">
+            <li><span class="point-ico" aria-hidden="true"><svg class="ico"><use href="#i-menu"/></svg></span><span><strong>A short, clear menu</strong>Burgers, braai, wraps, sides, drinks and something sweet</span></li>
+            <li><span class="point-ico" aria-hidden="true"><svg class="ico"><use href="#i-chat"/></svg></span><span><strong>Order on WhatsApp</strong>Your order arrives already written out</span></li>
+            <li><span class="point-ico" aria-hidden="true"><svg class="ico"><use href="#i-receipt"/></svg></span><span><strong>Prices up front</strong>Your total updates as you add things</span></li>
           </ul>
         </div>
-
-        <div class="about-side">
-          <div class="stat">
-            <span class="stat-num">10:00–20:30</span>
-            <span class="stat-label">Daily hours</span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">Joburg</span>
-            <span class="stat-label">Local flavour, clean vibe</span>
-          </div>
-          <div class="note">
-            <p class="note-title">Tip</p>
-            <p class="note-body">Add items while you browse — your basket stays with you.</p>
-          </div>
-        </div>
+        <figure class="about-media">
+          <img src="thumbnails/ribs.jpg" alt="Glazed BBQ ribs with charred edges" loading="lazy" />
+        </figure>
       </div>
     </section>
 
     <!-- Location -->
-    <section class="reveal section" id="location" data-section="location">
-      <div class="container location-grid">
-        <div class="location-card">
-          <h2>Location & Hours</h2>
-          <div class="info-row">
-            <span class="info-label">Area</span>
-            <span class="info-value">Joburg</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Hours</span>
-            <span class="info-value">10:00 – 20:30</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Best for</span>
-            <span class="info-value">Menu check → quick call → fast order</span>
-          </div>
-
-          <div class="location-actions">
-            <a class="btn btn-ghost" id="callLinkTop" href="tel:+27000000000">Call</a>
-            <a class="btn btn-primary" href="#order">WhatsApp Order</a>
+    <section class="section reveal" id="location" data-section="location">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <h2>Location & hours</h2>
+          <dl class="info-list">
+            <div><dt><svg class="ico"><use href="#i-pin"/></svg>Area</dt><dd>Johannesburg</dd></div>
+            <div><dt><svg class="ico"><use href="#i-clock"/></svg>Hours</dt><dd>Daily, 10:00 – 20:30</dd></div>
+            <div><dt><svg class="ico"><use href="#i-bike"/></svg>Delivery</dt><dd>R25 flat fee</dd></div>
+            <div><dt><svg class="ico"><use href="#i-chat"/></svg>Ordering</dt><dd>WhatsApp or a quick call</dd></div>
+          </dl>
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="#order"><svg class="ico"><use href="#i-chat"/></svg>Order on WhatsApp</a>
+            <a class="btn btn-outline" id="callLinkTop" href="tel:+27000000000"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
           </div>
         </div>
 
-        <div class="map-shell" aria-label="Map placeholder">
-          <div class="map-placeholder">
-            <p class="map-title">Joburg</p>
-            <p class="map-sub">Tap Order or Call — quick action first, always.</p>
+        <div class="hours-card" aria-label="Opening hours this week">
+          <div class="hours-head">
+            <h3>This week</h3>
+            <span class="status" data-status><span class="status-dot"></span><span class="status-text">Checking hours</span></span>
           </div>
+          <ol class="hours-list" id="hoursList"></ol>
+          <p class="hours-note">Same hours every day of the week</p>
         </div>
       </div>
     </section>
 
     <!-- Order -->
-    <section class="reveal section" id="order" data-section="order">
+    <section class="section reveal" id="order" data-section="order">
       <div class="container order-grid">
-        <div class="order-panel">
-          <div class="section-head tight">
-            <h2>Send Your Order</h2>
-            <p class="section-sub">We'll Take Care Of You.</p>
-          </div>
+        <div class="order-intro">
+          <h2>Send your order</h2>
+          <p class="section-sub">Add your name, choose collection or delivery, and we'll open WhatsApp with your order written out.</p>
 
           <form id="orderForm" class="order-form" novalidate>
             <label class="field">
-              <span class="field-label"><b>Your Name:</b></span>
-              <input id="clientName" name="clientName" type="text" autocomplete="name" placeholder="e.g John Smith" required />
+              <span class="field-label">Your name</span>
+              <input id="clientName" name="clientName" type="text" autocomplete="name" placeholder="e.g. Thandi M" required />
             </label>
 
-            <div class="order-summary" aria-live="polite">
-              <div class="order-summary-head">
-                <p class="order-summary-title">Your Order</p>
-                <p class="order-summary-sub" id="orderCount">0 items</p>
+            <div class="field">
+              <span class="field-label">How do you want it</span>
+              <div class="segmented" role="radiogroup" aria-label="Collection or delivery">
+                <button type="button" class="seg is-on" data-mode="collect" role="radio" aria-checked="true"><svg class="ico"><use href="#i-bag"/></svg>Collect</button>
+                <button type="button" class="seg" id="deliveryToggle" data-mode="delivery" role="radio" aria-checked="false"><svg class="ico"><use href="#i-bike"/></svg>Delivery <span class="seg-fee" id="deliveryFeeLabel">+ R25</span></button>
               </div>
-
-              <ul id="orderList" class="order-list"></ul>
-
-              
-              <div class="delivery-row" aria-label="Delivery options">
-                <button class="delivery-toggle" id="deliveryToggle" type="button" aria-pressed="false">
-                  <span class="delivery-label">Delivery</span>
-                  <span class="delivery-fee" id="deliveryFeeLabel">+ R25</span>
-                </button>
-                <p class="delivery-note" id="deliveryNote">Optional. Adds a delivery fee to your total.</p>
-              </div>
-
-              <div class="delivery-fields" id="deliveryFields" hidden>
-                <label class="field">
-                  <span class="field-label">Delivery Address</span>
-                  <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="Street, suburb, area…"></textarea>
-                </label>
-              </div>
-<div class="totals">
-                <div class="totals-row">
-                  <span class="totals-label">Subtotal</span>
-                  <span class="totals-value" id="subtotalValue">R0</span>
-                </div>
-                <div class="totals-row delivery" id="deliveryRow" hidden>
-                  <span class="totals-label">Delivery</span>
-                  <span class="totals-value" id="deliveryValue">R0</span>
-                </div>
-                <div class="totals-row grand">
-                  <span class="totals-label">Total</span>
-                  <span class="totals-value" id="totalValue">R0</span>
-                </div>
-              </div>
-
-              <div class="order-summary-foot">
-                <p class="muted" id="orderHint">Add items from the menu above.</p>
-                <button class="btn btn-primary btn-wide" id="sendOrderBtn" type="submit">
-                  Send Order on WhatsApp
-                </button>
-              </div>
-
-              <p class="form-error" id="formError" role="alert" aria-live="assertive"></p>
             </div>
-          </form>
 
-          <div class="contact-inline">
-            <a class="chip" href="#order" aria-label="WhatsApp order">WhatsApp</a>
-            <a class="chip" id="callLinkInline" href="tel:+27000000000">Call</a>
-          </div>
+            <label class="field" id="deliveryFields" hidden>
+              <span class="field-label">Delivery address</span>
+              <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="Street, suburb, area"></textarea>
+            </label>
+
+            <ol class="steps">
+              <li><span>1</span>Pick items and quantities</li>
+              <li><span>2</span>Enter your name</li>
+              <li><span>3</span>Tap send, then send the message in WhatsApp</li>
+            </ol>
+          </form>
         </div>
 
-        <aside class="order-aside">
-          <div class="aside-card">
-            <h3>How it works</h3>
-            <ol class="steps">
-              <li>Pick items + quantities</li>
-              <li>Enter your name</li>
-              <li>Tap “Send Order”</li>
-            </ol>
-            <p class="small">
-              Your order number auto-increments: <strong>SC-001 → SC-002 → …</strong>
-            </p>
-          </div>
-
-          <div class="aside-card social">
-            <h3>Follow</h3>
-            <div class="social-row">
-              <!-- Instagram -->
-              <a class="icon-link ig" href="#" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9A3.5 3.5 0 0 0 20 16.5v-9A3.5 3.5 0 0 0 16.5 4h-9Z"/>
-                  <path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
-                  <path d="M17.5 6.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/>
-                </svg>
-              </a>
-
-              <!-- TikTok -->
-              <a class="icon-link tt" href="#" aria-label="TikTok">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M14 3c.3 2.7 2 4.9 4.7 5.2V11c-1.8.1-3.5-.5-4.7-1.5V16c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6c.4 0 .8 0 1.2.1v3.2c-.4-.2-.8-.3-1.2-.3-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3V3h3Z"/>
-                </svg>
-              </a>
-
-              <!-- Facebook -->
-              <a class="icon-link fb" href="#" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M13.5 22v-8h2.7l.4-3H13.5V9.1c0-.9.2-1.5 1.6-1.5h1.6V5c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8V11H6.8v3h2.4v8h4.3Z"/>
-                </svg>
-              </a>
+        <!-- The ticket -->
+        <aside class="ticket" aria-label="Your order" aria-live="polite">
+          <div class="ticket-paper">
+            <div class="ticket-head">
+              <div>
+                <p class="ticket-brand">Shark Café</p>
+                <p class="ticket-sub" id="ticketWhen">Johannesburg</p>
+              </div>
+              <div class="ticket-num">
+                <span>Order</span>
+                <strong id="ticketNum">#SC-001</strong>
+              </div>
             </div>
 
-            <p class="small">Replace these with your real links later.</p>
+            <ul id="orderList" class="ticket-lines"></ul>
+
+            <div class="ticket-totals">
+              <div class="t-row"><span>Items</span><span id="orderCount">0</span></div>
+              <div class="t-row"><span>Subtotal</span><span id="subtotalValue">R0</span></div>
+              <div class="t-row" id="deliveryRow" hidden><span>Delivery</span><span id="deliveryValue">R25</span></div>
+              <div class="t-row grand"><span>Total</span><span id="totalValue">R0</span></div>
+            </div>
+
+            <button class="btn btn-primary btn-wide" id="sendOrderBtn" type="submit" form="orderForm">
+              <svg class="ico"><use href="#i-chat"/></svg>Send order on WhatsApp
+            </button>
+            <p class="form-error" id="formError" role="alert" aria-live="assertive"></p>
+            <p class="ticket-hint" id="orderHint">Add items from the menu above</p>
           </div>
         </aside>
       </div>
     </section>
-
-    <footer class="footer">
-      <div class="container footer-inner">
-        <p class="footer-brand">🦈 Shark Café • Joburg</p>
-        <p class="footer-note">Hours: 10:00 – 20:30 • WhatsApp or Call to order</p>
-        <p class="footer-designed">Designed by <strong>Sharkcxde_</strong></p>
-      </div>
-    </footer>
   </main>
 
-  <!-- Sticky action bar -->
-  <div class="sticky-bar" role="region" aria-label="Quick actions">
-    <a class="sticky-btn" href="#order">WhatsApp Order</a>
-    <a class="sticky-btn alt" id="stickyCall" href="tel:+27000000000">Call</a>
-  </div>
+  <footer class="footer">
+    <div class="footer-panel">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand light" href="#top">
+            <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand-name">Shark Café</span>
+          </a>
+          <p>Burgers, braai and wings in Johannesburg</p>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h4>Menu</h4>
+            <a href="#menu" data-jump="burgers">Burgers</a>
+            <a href="#menu" data-jump="braai">Braai</a>
+            <a href="#menu" data-jump="sides">Sides</a>
+            <a href="#menu" data-jump="drinks">Drinks</a>
+          </div>
+          <div>
+            <h4>Visit</h4>
+            <span>Daily, 10:00 – 20:30</span>
+            <a href="#location">Location & hours</a>
+          </div>
+          <div>
+            <h4>Order</h4>
+            <a href="#order">WhatsApp</a>
+            <a id="callLinkInline" href="tel:+27000000000">Call</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Shark Café</span>
+        <div class="social-row">
+          <a class="icon-link" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+          </a>
+          <a class="icon-link" href="#" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3c.3 2.7 2 4.9 4.7 5.2V11c-1.8.1-3.5-.5-4.7-1.5V16a6 6 0 1 1-6-6c.4 0 .8 0 1.2.1v3.2A3 3 0 1 0 11 16V3Z"/></svg>
+          </a>
+          <a class="icon-link" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-8h2.7l.4-3H14V9.1c0-.9.3-1.5 1.6-1.5h1.6V5c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.6V11H7.5v3H10v8"/></svg>
+          </a>
+        </div>
+        <span class="footer-demo">A demo site. The phone and WhatsApp numbers are placeholders. 2L bottle photo by Rémy Ryan Robert, <a href="https://commons.wikimedia.org/wiki/File:Une_bouteille_de_Coca-Cola_2_Litres.JPG" target="_blank" rel="noopener">CC BY-SA 3.0</a></span>
+      </div>
+    </div>
+  </footer>
 
-  <!-- Creative Mobile Dock Navbar -->
+  <!-- Mobile dock -->
   <nav class="mobile-dock" aria-label="Mobile navigation">
-    <a class="dock-item is-active" href="#top" data-dock="home" aria-label="Home">
-      <span class="dock-ico" aria-hidden="true">⌂</span>
-      <span class="dock-label">Home</span>
-    </a>
-    <a class="dock-item" href="#menu" data-dock="menu" aria-label="Menu">
-      <span class="dock-ico" aria-hidden="true">≋</span>
-      <span class="dock-label">Menu</span>
-    </a>
-    <a class="dock-item" href="#location" data-dock="location" aria-label="Location">
-      <span class="dock-ico" aria-hidden="true">📍</span>
-      <span class="dock-label">Visit</span>
-    </a>
-    <a class="dock-item dock-primary" href="#order" data-dock="order" aria-label="Order">
-      <span class="dock-ico" aria-hidden="true">✦</span>
-      <span class="dock-label">Order</span>
+    <a class="dock-item is-active" href="#top" data-dock="home"><svg class="ico"><use href="#i-home"/></svg><span>Home</span></a>
+    <a class="dock-item" href="#menu" data-dock="menu"><svg class="ico"><use href="#i-menu"/></svg><span>Menu</span></a>
+    <a class="dock-item" href="#location" data-dock="location"><svg class="ico"><use href="#i-pin"/></svg><span>Visit</span></a>
+    <a class="dock-item dock-order" href="#order" data-dock="order">
+      <svg class="ico"><use href="#i-bag"/></svg>
+      <span class="dock-order-label" id="dockLabel">Order</span>
+      <span class="dock-count" id="dockCount" hidden>0</span>
     </a>
   </nav>
 
-  <!-- Success Modal -->
+  <!-- Success modal -->
   <div class="modal" id="successModal" aria-hidden="true">
     <div class="modal-backdrop" data-close="true"></div>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
-      <div class="modal-top">
-        <div class="modal-badge" aria-hidden="true">✓</div>
-        <button class="modal-close" type="button" aria-label="Close" data-close="true">✕</button>
-      </div>
-
-      <h3 id="modalTitle">Thank you!</h3>
-      <p id="modalDesc" class="modal-desc">Your order is placed.</p>
-
+      <button class="modal-close" type="button" aria-label="Close" data-close="true"><svg class="ico"><use href="#i-x"/></svg></button>
+      <span class="modal-badge" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg></span>
+      <h3 id="modalTitle">Your order is ready to send</h3>
+      <p id="modalDesc" class="modal-desc">WhatsApp has opened with your order. Send the message there and we'll confirm it.</p>
       <div class="modal-order">
-        <span class="modal-order-label">Order Number</span>
-        <span class="modal-order-num" id="modalOrderNum">#SC-001</span>
+        <span>Order number</span>
+        <strong id="modalOrderNum">#SC-001</strong>
       </div>
-
       <div class="modal-actions">
-        <a class="btn btn-primary" href="#menu" data-close="true">Back to Menu</a>
-        <a class="btn btn-ghost" href="#order" data-close="true">View Order</a>
+        <a class="btn btn-primary" href="#menu" data-close="true">Back to the menu</a>
+        <button class="btn btn-outline" type="button" data-close="true">Close</button>
       </div>
     </div>
   </div>
 
-
   <!-- Toast -->
-  <div class="toast" id="toast" aria-live="polite" aria-atomic="true" hidden>
-    <div class="toast-card">
-      <span class="toast-dot" aria-hidden="true"></span>
-      <p class="toast-text" id="toastText">Added to order</p>
-    </div>
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true">
+    <svg class="ico"><use href="#i-check"/></svg>
+    <span id="toastText">Added to order</span>
+    <a href="#order" class="toast-link">View</a>
   </div>
 
   <script src="script.js" defer></script>
